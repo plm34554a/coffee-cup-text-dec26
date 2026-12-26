@@ -9,10 +9,11 @@ import os
 from pathlib import Path
 
 # The mug's 3 PM plea: lowercase text-speak, a mug-specific image of
-# emptiness (a coffee ring and regrets), then escalating office threats.
+# emptiness (a coffee ring with feelings), then one sharp betrayal —
+# the water cooler at least stays full.
 TEXT = (
-    "hey. it's your mug. 3pm and i'm down to a coffee ring and regrets — "
-    "refill me before i cc your boss and start dating the water cooler."
+    "hey. it's your mug. it's 3pm and i'm a coffee ring with feelings. "
+    "refill me before i move in with the water cooler — at least he stays full."
 )
 
 
